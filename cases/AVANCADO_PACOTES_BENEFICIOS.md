@@ -1,7 +1,11 @@
 **Titulo**: Sistema de Assinatura de Pacotes de Benefícios Orientado a Eventos
+
 **Nivel**: Avançado
+
 **Temas**: Arquitetura orientada a eventos, processamento em larga escala, assinaturas mensais, integração com múltiplos parceiros, pub/sub, gargalos de throughput, DLQs, caos operacional em picos mensais.
+
 **Resumo do Problema:** 
+
 * O sistema comercializa pacotes de benefícios fornecidos por parceiros externos e realiza a renovação mensal das assinaturas de milhões de clientes. O processamento ocorre em massa no início de cada ciclo, quando todos os clientes são lidos de um banco de dados não relacional estruturado em tabela única. Cada cliente gera um evento publicado em uma plataforma de mensageria, consumido por múltiplos serviços especializados que aplicam lógicas distintas de acordo com o parceiro e o tipo de operação (renovação, contratação, suspensão, cancelamento).
 * A arquitetura atual apresenta limitações críticas: o processamento mensal é lento e pode levar vários dias; 
 * Cada novo parceiro exige infraestrutura e regras específicas, aumentando a complexidade; a API central de dados cadastrais sofre saturação em picos e causa falhas distribuídas; o modelo de tabela única gera inconsistências e dependências de ordem; e as DLQs acumulam grande volume, dificultando a recuperação. 
