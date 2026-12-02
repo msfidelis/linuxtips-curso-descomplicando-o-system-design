@@ -106,5 +106,5 @@
 | Case                  | Link                                                                  |
 |-----------------------|-----------------------------------------------------------------------|
 | Encurtador de Links   | [Draw.io](/cases/turma-4/T4-Encurtador-de-Links.drawio.xml)           |
-
+| Catalogo de Livros    | [Draw.io](/cases/turma-4/T4-Checkout-Livraria.drawio.xml)             |
 
