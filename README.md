@@ -63,6 +63,46 @@
 | Sistemas de Reservas Online | Avançado  | [Link](/cases/AVANCADO_RESERVA_ONLINE.md) | 
 | Formulários OCR | Avançado  | [Link](/cases/AVANCADO_FORMULARIOS_OCR.md) | 
 | Chats Imobiliários | Avançado  | [Link](/cases/AVANCADO_CHATS_IMOB.md) | 
+| API de Cotação de Moedas com Cache | Basico | [Link](/cases/BASICO_COTACAO_MOEDAS_CACHE.md) |
+| Upload e Redimensionamento de Imagens | Basico | [Link](/cases/BASICO_UPLOAD_IMAGENS.md) |
+| Agendamento Online para Clínicas | Basico | [Link](/cases/BASICO_AGENDAMENTO_CLINICA.md) |
+| Serviço de Feature Flags | Basico | [Link](/cases/BASICO_FEATURE_FLAGS.md) |
+| Timeline de Rede Social | Intermediário | [Link](/cases/INTERMEDIARIO_FEED_REDE_SOCIAL.md) |
+| Plataforma de Entrega de Webhooks | Intermediário | [Link](/cases/INTERMEDIARIO_PLATAFORMA_WEBHOOKS.md) |
+| Plataforma de Vídeo-Aulas | Intermediário | [Link](/cases/INTERMEDIARIO_STREAMING_VIDEO_AULAS.md) |
+| Agendador Distribuído de Jobs | Intermediário | [Link](/cases/INTERMEDIARIO_AGENDADOR_JOBS_DISTRIBUIDO.md) |
+| Venda de Ingressos com Fila Virtual | Avançado | [Link](/cases/AVANCADO_VENDA_INGRESSOS_FILA_VIRTUAL.md) |
+| SaaS Multi-Tenant com Cell-Based Architecture | Avançado | [Link](/cases/AVANCADO_SAAS_CELL_BASED.md) |
+| Motor de Antifraude em Tempo Real | Avançado | [Link](/cases/AVANCADO_MOTOR_ANTIFRAUDE_TEMPO_REAL.md) |
+| Matching Engine de Corretora | Avançado | [Link](/cases/AVANCADO_MATCHING_ENGINE_CORRETORA.md) |
+| Migração de Monolito com Strangler Fig | Avançado | [Link](/cases/AVANCADO_MIGRACAO_MONOLITO_STRANGLER.md) |
+| Exportação Assíncrona de Relatórios Grandes | Basico | [Link](/cases/BASICO_EXPORTACAO_RELATORIOS_GRANDES.md) |
+| Acesso Remoto Seguro a Sistema Legado | Basico | [Link](/cases/BASICO_EXPOSICAO_SEGURA_LEGADO.md) |
+| Redução de Custo em SaaS Single-Tenant | Basico | [Link](/cases/BASICO_REDUCAO_CUSTO_SAAS_SINGLE_TENANT.md) |
+| Editor de Documentos com Compilação Isolada | Basico | [Link](/cases/BASICO_EDITOR_DOCUMENTOS_COMPILACAO.md) |
+| Conversão Cambial na Autorização de Compras | Intermediário | [Link](/cases/INTERMEDIARIO_CONVERSAO_CAMBIAL_AUTORIZACAO.md) |
+| Extração de Notas Fiscais com IA | Intermediário | [Link](/cases/INTERMEDIARIO_EXTRACAO_NOTAS_FISCAIS_IA.md) |
+| Busca Semântica com RAG | Intermediário | [Link](/cases/INTERMEDIARIO_BUSCA_SEMANTICA_RAG.md) |
+| Backend de Crédito Multi-Instituição | Intermediário | [Link](/cases/INTERMEDIARIO_CREDITO_MULTI_INSTITUICAO.md) |
+| Shadow Traffic para Novas Versões | Intermediário | [Link](/cases/INTERMEDIARIO_SHADOW_TRAFFIC_NOVAS_VERSOES.md) |
+| Acervo Audiovisual On-Premise | Intermediário | [Link](/cases/INTERMEDIARIO_ACERVO_AUDIOVISUAL_ON_PREMISE.md) |
+| Apuração de Campanhas de Incentivo | Intermediário | [Link](/cases/INTERMEDIARIO_APURACAO_CAMPANHAS_INCENTIVO.md) |
+| Perfis Públicos com SEO e SSR | Intermediário | [Link](/cases/INTERMEDIARIO_PERFIS_PUBLICOS_SEO.md) |
+| Pedidos via Chat com IA | Intermediário | [Link](/cases/INTERMEDIARIO_PEDIDOS_VIA_CHAT_IA.md) |
+| Sincronização via CDC | Intermediário | [Link](/cases/INTERMEDIARIO_REPLICACAO_CDC.md) |
+| Hub de Integração com Plataformas de Delivery | Intermediário | [Link](/cases/INTERMEDIARIO_HUB_INTEGRACAO_DELIVERY.md) |
+| Plataforma de Seguros Multi-Produto | Intermediário | [Link](/cases/INTERMEDIARIO_PLATAFORMA_SEGUROS_MULTI_PRODUTO.md) |
+| Envio de Arquivos em Lote via FTP | Intermediário | [Link](/cases/INTERMEDIARIO_ENVIO_ARQUIVOS_LOTE_FTP.md) |
+| Sincronização de Estoque B2B com ERPs | Intermediário | [Link](/cases/INTERMEDIARIO_SINCRONIZACAO_ESTOQUE_B2B.md) |
+| ERP Multi-Filial Offline-First | Intermediário | [Link](/cases/INTERMEDIARIO_ERP_MULTI_FILIAL_OFFLINE.md) |
+| Busca Global em SaaS Multi-Tenant | Avançado | [Link](/cases/AVANCADO_BUSCA_GLOBAL_SAAS_MULTI_TENANT.md) |
+| Rede Profissional: Grafo e Mensagens | Avançado | [Link](/cases/AVANCADO_REDE_PROFISSIONAL_GRAFO_MENSAGENS.md) |
+| Home Broker: Ordens, Saldo e Custódia | Avançado | [Link](/cases/AVANCADO_HOME_BROKER_ORDENS.md) |
+| Gestão de Chaves PIX (DICT) | Avançado | [Link](/cases/AVANCADO_DIRETORIO_CHAVES_PIX.md) |
+| Distribuição de Conteúdo Audiovisual | Avançado | [Link](/cases/AVANCADO_DISTRIBUICAO_CONTEUDO_MIDIA.md) |
+| Agentes de IA para Ações Proativas | Avançado | [Link](/cases/AVANCADO_AGENTES_IA_ACOES_PROATIVAS.md) |
+| Geração de Vídeos com IA | Avançado | [Link](/cases/AVANCADO_GERACAO_VIDEOS_IA.md) |
+| Gestão de Segredos e Certificados | Avançado | [Link](/cases/AVANCADO_GESTAO_SEGREDOS_CERTIFICADOS.md) |
 
 
 ## Cases Resolvidos 
