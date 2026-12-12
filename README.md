@@ -1,4 +1,4 @@
-# Repositório de Recursos do Curso Descomplicando o System Design da LinuxTips! 
+# Repositório de Recursos do Curso de System Design da LinuxTips! 
 
 
 # Materiais de Aula
